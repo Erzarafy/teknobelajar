@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panduan Install ffmpeg-skill | TeknoBelajar</title>
+<meta name="description" content="Cara install ffmpeg-skill dan lima contoh perintah edit video lokal dengan agent AI, tanpa cloud dan tanpa API key.">
+<style>
+  :root { --ink: #141414; --card: #1d1d1f; --yellow: #ffc93c; --text: #f2f2f2; --muted: #b8b8b8; --line: #2e2e30; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--ink); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; padding: 24px 16px 64px; }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  .brand { font-weight: 800; font-size: 15px; letter-spacing: 0.04em; margin-bottom: 28px; }
+  .brand span { color: var(--yellow); }
+  h1 { font-size: 30px; line-height: 1.25; margin-bottom: 12px; }
+  h1 em { color: var(--yellow); font-style: normal; }
+  .intro { color: var(--muted); margin-bottom: 28px; }
+  .intro a { color: var(--yellow); }
+  h2 { font-size: 19px; margin: 32px 0 14px; }
+  h2 .num { color: var(--yellow); }
+  ol.steps { list-style: none; counter-reset: t; }
+  ol.steps li { counter-increment: t; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px 14px 52px; margin-bottom: 10px; position: relative; }
+  ol.steps li::before { content: counter(t); position: absolute; left: 16px; top: 13px; width: 24px; height: 24px; border-radius: 50%; background: var(--yellow); color: #141414; font-weight: 800; font-size: 14px; text-align: center; line-height: 24px; }
+  ol.steps li small { color: var(--muted); }
+  .code { display: block; background: #101012; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin-top: 8px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; color: var(--yellow); overflow-x: auto; white-space: nowrap; }
+  ul.rules { list-style: none; }
+  ul.rules li { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; }
+  ul.rules li::before { content: "\2713  "; color: var(--yellow); font-weight: 800; }
+  .links { margin-top: 36px; border-top: 1px solid var(--line); padding-top: 20px; }
+  .links a { display: block; color: var(--yellow); text-decoration: none; padding: 6px 0; font-weight: 600; }
+  .links a:hover { text-decoration: underline; }
+  .foot { margin-top: 28px; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">TEKNO<span>BELAJAR</span></div>
+
+  <h1>Panduan Install <em>ffmpeg-skill</em></h1>
+  <p class="intro">ffmpeg-skill memberi agent AI editor video lokal bertenaga FFmpeg. Claude Code, Cursor, Codex, atau klien MCP apa pun bisa mengedit footage-mu lalu memeriksa hasil editnya sendiri. Semua berjalan offline, tanpa cloud dan tanpa API key. Panduan ini dari video <a href="https://www.youtube.com/@TeknoBelajar">Edit Video Cukup Ngobrol sama AI, Tanpa Upload ke Cloud</a> di channel TeknoBelajar.</p>
+
+  <h2>Cara install</h2>
+  <ol class="steps">
+    <li>Pastikan FFmpeg dan Python sudah terpasang di komputermu.</li>
+    <li>Jalankan perintah install ini. <span class="code">npx ffmpeg-skill</span></li>
+    <li>Buka agent-mu dan mulai beri perintah edit dengan bahasa biasa.</li>
+  </ol>
+
+  <h2><span class="num">5</span> contoh perintah edit</h2>
+  <ol class="steps">
+    <li>Caption karaoke. <span class="code">Buatkan caption karaoke untuk video ini.</span></li>
+    <li>Ubah ke vertikal. <span class="code">Ubah video 16:9 ini menjadi vertikal 9:16.</span></li>
+    <li>Hapus bagian senyap. <span class="code">Hapus bagian senyap dari rekaman ini.</span></li>
+    <li>Samakan volume. <span class="code">Samakan volume audio video ini.</span></li>
+    <li>Potong klip pendek. <span class="code">Potong bagian terbaiknya menjadi klip vertikal dengan caption.</span></li>
+  </ol>
+
+  <h2>Yang perlu kamu tahu</h2>
+  <ul class="rules">
+    <li>Isinya 41 tool FFmpeg lokal untuk potong, gabung, caption, reframe, audio, dan pemeriksaan hasil.</li>
+    <li>Agent memeriksa durasi, ukuran frame, dan audio hasil edit sebelum melaporkan selesai.</li>
+    <li>File sumbermu dilindungi dan tidak diupload ke mana pun.</li>
+  </ul>
+
+  <div class="links">
+    <a href="https://github.com/kajisho5/ffmpeg-skill">Repo resmi ffmpeg-skill di GitHub</a>
+    <a href="https://www.youtube.com/@TeknoBelajar">Channel YouTube TeknoBelajar</a>
+  </div>
+
+  <p class="foot">TeknoBelajar, belajar AI dengan cara yang jujur dan bisa dicoba langsung.</p>
+</div>
+</body>
+</html>
